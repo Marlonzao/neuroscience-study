@@ -29,7 +29,7 @@ C) resting potential; steady state
 D) Nernst potential; steady state
 **Correct answer: C) resting potential; steady state**
 Explanation:
-At the **[[resting potential]]**, many ions (K⁺, Na⁺, Cl⁻, etc.) move across the membrane at the same time. Their individual fluxes do **not** stop; instead, they **balance each other out**, so the overall membrane voltage stays constant. This situation is **not** an equilibrium (which means no net ion movement). Instead, it is a **steady state**, which means ion flows continue but perfectly balance, maintained by active mechanisms like the Na⁺/K⁺ pump.
+At the **[[Resting potential]]**, many ions (K⁺, Na⁺, Cl⁻, etc.) move across the membrane at the same time. Their individual fluxes do **not** stop; instead, they **balance each other out**, so the overall membrane voltage stays constant. This situation is **not** an equilibrium (which means no net ion movement). Instead, it is a **steady state**, which means ion flows continue but perfectly balance, maintained by active mechanisms like the Na⁺/K⁺ pump.
 
 <hr>
 

@@ -24,7 +24,7 @@ C) neither
 Right answer: B
 
 Explanation:
-A larger number of ion channels means that more current can leak out of the membrane, and so the membrane [[resistance]] is lower. Conversely, a smaller number of channels means that less current (fewer ions) can pass through the membrane, and so the membrane resistance is higher. Axial resistance affects current flow through the cytoplasm and is not directly affected by the number of ion channels.
+A larger number of ion channels means that more current can leak out of the membrane, and so the membrane [[Resistance]] is lower. Conversely, a smaller number of channels means that less current (fewer ions) can pass through the membrane, and so the membrane resistance is higher. Axial resistance affects current flow through the cytoplasm and is not directly affected by the number of ion channels.
 
 <hr>
 

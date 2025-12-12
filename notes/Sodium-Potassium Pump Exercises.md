@@ -15,7 +15,7 @@ D) The resting potential of the neuron will change
 E) The neuron will no longer be able to function properly
 Right Answer: C, D, E
 Explanation:
-With the Na+/K+ pump not working properly, the concentrations of Na+ and K+ ions inside and outside of the neuron will begin to change. These changes can alter the [[resting potential]] of the neuron and disrupt a neuron’s electrical signalling.
+With the Na+/K+ pump not working properly, the concentrations of Na+ and K+ ions inside and outside of the neuron will begin to change. These changes can alter the [[Resting potential]] of the neuron and disrupt a neuron’s electrical signalling.
 
 See also:
 [[Sodium-Potassium Pump]]

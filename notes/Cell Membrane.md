@@ -6,9 +6,9 @@ A cell membrane is composed of fat, [[Ion Filters]], [[Sodium-Potassium Pump]] a
 
 The membrane acts like a capacitor, but remember, the membrane is actually cylindrical so we have many capacitors in parallel. Channels ([[Ion Filters]] / [[Sodium-Potassium Pump]]) act like resistors, altering the conductance and permeability to ions and allowing current to leak out of the cell. So we can think of the resistance here along the membrane in parallel. Additionally, we also have resistance to current flow axially, along the neuron in series.
 
-In a non-resting neuron, the [[membrane potential]] won't be constant everywhere across the [[cell membrane]].
+In a non-resting neuron, the [[Membrane Potential]] won't be constant everywhere across the [[Cell Membrane]].
 
-Neurons change the [[membrane potential]] in order to send signals 
+Neurons change the [[Membrane Potential]] in order to send signals 
 
 If you're familiar with electronics, you might recognize this particular RC arrangement as a [[low pass filter]].
 

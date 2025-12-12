@@ -1,7 +1,7 @@
 #biology , #physics,  #the-brain, #bioelectricity 
 
 **What is the Nernst Potential?**
-It is an equation which calculates the [[cell membrane]] potential at which the diffusion and electrostatic forces for an ion balance out. When we solve for the Nernst equation for a given ion and its concentration inside and outside of the cell, we're solving for the point at which the [[Electrostatic force]] exactly balances out the [[Diffusion]].
+It is an equation which calculates the [[Cell Membrane]] potential at which the diffusion and electrostatic forces for an ion balance out. When we solve for the Nernst equation for a given ion and its concentration inside and outside of the cell, we're solving for the point at which the [[Electrostatic force]] exactly balances out the [[Diffusion]].
 
 **How can one also refer to the Nernst potential equation?**
 Reversal potential, Equilibrium potential

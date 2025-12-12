@@ -23,12 +23,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "voltage-gated channels.md",
+                "file": "notes/action potential.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "voltage-gated channels"
+              "title": "action potential"
             }
           },
           {
@@ -37,7 +37,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "refractory period.md",
+                "file": "notes/refractory period.md",
                 "mode": "source",
                 "source": false
               },
@@ -51,7 +51,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "kinetics.md",
+                "file": "notes/kinetics.md",
                 "mode": "source",
                 "source": false
               },
@@ -227,40 +227,42 @@
   },
   "active": "e3a90a2d663310f6",
   "lastOpenFiles": [
+    "notes/ATP.md",
+    "notes",
+    "notes/voltage-gated channels.md",
     "assets/Pasted image 20251212124634.png",
-    "action potential.md",
-    "refractory period.md",
+    "notes/action potential.md",
+    "notes/refractory period.md",
     "assets/Pasted image 20251212124313.png",
     "assets/Pasted image 20251212124056.png",
     "assets/Pasted image 20251212123846.png",
     "assets/Pasted image 20251212123819.png",
     "assets/Pasted image 20251212123736.png",
-    "hyperpolarization.md",
-    "voltage-gated channels.md",
-    "kinetics.md",
-    "Goldman Equation.md",
-    "tetrodotoxin.md",
-    "depolarization.md",
+    "notes/hyperpolarization.md",
+    "notes/kinetics.md",
+    "notes/Goldman Equation.md",
+    "notes/tetrodotoxin.md",
+    "notes/depolarization.md",
     "assets/Pasted image 20251210002115.png",
-    "Membrane Potential Exercises.md",
-    "Nernst Potential.md",
-    "Nernst potential exercise.md",
-    "membrane resistance.md",
-    "length constant.md",
-    "Ion Filters.md",
+    "notes/Membrane Potential Exercises.md",
+    "notes/Nernst Potential.md",
+    "notes/Nernst potential exercise.md",
+    "notes/membrane resistance.md",
+    "notes/length constant.md",
+    "notes/Ion Filters.md",
     "How ions on the neuron can achieve equilibrium.md",
     "assets/Pasted image 20251125015315.png",
-    "time constant exercises.md",
+    "notes/time constant exercises.md",
     "time constants.md",
-    "Membrane Capacitance.md",
-    "axon.md",
+    "notes/Membrane Capacitance.md",
+    "notes/axon.md",
     "assets/Pasted image 20251125015014.png",
     "axons.md",
-    "Cell Membrane.md",
-    "Resistance.md",
-    "time constant.md",
-    "low pass filter.md",
-    "axial resistance.md",
+    "notes/Cell Membrane.md",
+    "notes/Resistance.md",
+    "notes/time constant.md",
+    "notes/low pass filter.md",
+    "notes/axial resistance.md",
     "assets/Pasted image 20251124234957.png",
     "assets/BalloonMetaphorAnimation.gif.crdownload",
     "articles/A non-invasive, flexible, lightweight, and wearable system for real-time ECG monitoring in freely moving mice\n.pdf",
@@ -271,7 +273,6 @@
     "articles/Donglei Emma Fan/Light programmable micro-nanomotors with optically tunable in-phase electric polarization.pdf",
     "articles/Donglei Emma Fan/s41467-019-13255-6.pdf",
     "articles/Donglei Emma Fan/A-roadmap-for-next-generation-nanomotors.pdf",
-    "articles/Donglei Emma Fan/A-roadmap-for-next-generation-nanomotors.pdf.crdownload",
-    "articles/Donglei Emma Fan/Massively parallel microbubble nano-assembly\n.pdf"
+    "articles/Donglei Emma Fan/A-roadmap-for-next-generation-nanomotors.pdf.crdownload"
   ]
 }

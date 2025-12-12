@@ -1,6 +1,6 @@
 #biology , #electrical-engineering , #bioelectricity 
 
-It is the [[resistance]] present in the axiom of an [[neuron]]
+It is the [[Resistance]] present in the axiom of an [[Neuron]]
 
 Increasing the diameter of the axon increases the cross-sectional area that allows current to flow, and so this leads to a decrease in the axial resistance.
 

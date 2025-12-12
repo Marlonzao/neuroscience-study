@@ -38,7 +38,7 @@ Thick axon membrane = thicker wires have lower resistance compared to thinner/sm
 
 If current can flow easier, we have a lower time constant.
 
-We can think about this question in terms of the time constant t = RC, where this axon has a low t because the membrane voltage changes quickly. So, if the axon has a large number of ion channels, the membrane resistance is low and the time constant is smaller (faster). Also, if the axon is thicker, the [[membrane capacitance]] is smaller and so again the time constant is smaller.
+We can think about this question in terms of the time constant t = RC, where this axon has a low t because the membrane voltage changes quickly. So, if the axon has a large number of ion channels, the membrane resistance is low and the time constant is smaller (faster). Also, if the axon is thicker, the [[Membrane Capacitance]] is smaller and so again the time constant is smaller.
 
 <HR>
 

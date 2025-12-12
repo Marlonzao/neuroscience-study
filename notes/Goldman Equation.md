@@ -15,7 +15,7 @@ In a resting neuron, there are many ions that can flow across the membrane, and 
 Now that we have a solid understanding of how a 'steady state' is different from an 'equilibrium,' let's get to the lesson. When you complete this section, you should be able to answer the following questions:
 
 1. What is permeability, and how does it factor into the GHK equation?
-2. How are the GHK equation and the equation for the [[Nernst potential]] related?
+2. How are the GHK equation and the equation for the [[Nernst Potential]] related?
 3. For a regular neuron, which ions are most and least permeable?
 
 What is Permeability?

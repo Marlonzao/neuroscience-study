@@ -43,4 +43,4 @@ C) it would be easier to initiate an action potential
 D) it would be harder to initiate an action potential
 Right answer:  **C) it would be easier to initiate an action potential**
 Explanation
-Twice as many voltage-gated sodium channels would mean that there would be a greater sodium current to more rapidly depolarize the cell. This would make it easier to initiate an action potential. Having more channels does not change the [[Nernst potential]] of sodium, so the [[amplitude of the action potential]] would not change, and the [[width of the action potential would]] not change since the width would still be largely constrained by the inactivation of the sodium channels
+Twice as many voltage-gated sodium channels would mean that there would be a greater sodium current to more rapidly depolarize the cell. This would make it easier to initiate an action potential. Having more channels does not change the [[Nernst Potential]] of sodium, so the [[amplitude of the action potential]] would not change, and the [[width of the action potential would]] not change since the width would still be largely constrained by the inactivation of the sodium channels
