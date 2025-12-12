@@ -23,12 +23,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "README.md",
+                "file": "notes/action potential.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "README"
+              "title": "action potential"
             }
           },
           {
@@ -225,14 +225,23 @@
       "simple-note-quiz:Quiz you note": false
     }
   },
-  "active": "fc3c8ceff00f4687",
+  "active": "e3a90a2d663310f6",
   "lastOpenFiles": [
+    "notes/Fourier Series.md.tmp.58831.1765557841316",
+    "notes/Nernst potential exercise.md.tmp.58831.1765557829113",
+    "notes/Goldman Equation Excercise.md.tmp.58831.1765557813130",
+    "notes/Nernst Potential.md.tmp.58831.1765557782889",
+    "Untitled",
+    "notes/Armand Paul Alivisatos.md",
+    "notes/Chad A. Mirkin.md",
+    "notes/Capacitance Exercises.md",
+    "notes/Robert S. Langer.md",
+    "README.md",
     "README.md.tmp.53431.1765556180781",
     "README.md.tmp.53431.1765556170764",
     "README.md.tmp.53431.1765556156945",
     "README.md.tmp.53431.1765556140328",
     "notes/action potential.md",
-    "README.md",
     "README.md.tmp.53431.1765556059933",
     "notes/ATP.md",
     "notes",
@@ -263,16 +272,7 @@
     "notes/Membrane Capacitance.md",
     "notes/axon.md",
     "assets/Pasted image 20251125015014.png",
-    "axons.md",
-    "notes/Cell Membrane.md",
-    "notes/Resistance.md",
-    "notes/time constant.md",
     "assets/Pasted image 20251124234957.png",
-    "assets/BalloonMetaphorAnimation.gif.crdownload",
-    "articles/A non-invasive, flexible, lightweight, and wearable system for real-time ECG monitoring in freely moving mice\n.pdf",
-    "Untitled.canvas",
-    "articles/Donglei Emma Fan/Design and Modeling of a Versatile MicroNanomotor Propulsion\nSystem by Light-Guided Dielectrophoresis.pdf",
-    "articles/Donglei Emma Fan/Design and Modeling of a Versatile MicroNanomotor Propulsion\nSystem by Light-Guided Dielectrophoresis.pdf.crdownload",
-    "articles/Donglei Emma Fan/Nanotweezers_for_Manipulating_Untethered_MicroNano.pdf"
+    "Untitled.canvas"
   ]
 }

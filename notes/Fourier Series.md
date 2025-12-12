@@ -1,3 +1,3 @@
 #math #needs-more-work
 
-Eu ainda não sei muito sobre fourier series
+I still don't know much about Fourier series

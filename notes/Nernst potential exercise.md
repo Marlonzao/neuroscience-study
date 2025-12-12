@@ -31,9 +31,9 @@ let calculate_nernst_potential = (ion_valence, ion_concentration_outside, ion_co
 	let first_part = calculate_first_part(ion_valence);
 	
 	let second_part = calculate_second_part(ion_concentration_outside, ion_concentration_inside);
-	
-	// Se não multiplicarmos por 1000 o resultado será em volts
-	// multiplique por 1000 para obter o resultado em mV
+
+	// If we don't multiply by 1000 the result will be in volts
+	// multiply by 1000 to get the result in mV
 	return first_part * second_part * 1000;
 }
 

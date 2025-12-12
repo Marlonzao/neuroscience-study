@@ -22,7 +22,7 @@ let calculate_first_part_goldman = () => {
 	return (R * T) / F;
 };
 
-// Íons em formato:
+// Ions in format:
 // [{ permeabilidade, valencia, inside, outside }, ...]
 let calculate_second_part_goldman = (ions) => {
 	let numerator = 0;
@@ -33,12 +33,12 @@ let calculate_second_part_goldman = (ions) => {
 		const inC = ion.inside;
 		const outC = ion.outside;
 		const z = ion.valencia;
-	
-		// Íons positivos: fora no numerador, dentro no denominador	
+
+		// Positive ions: outside in numerator, inside in denominator
 		if (z > 0) {
 			numerator += P * outC;
 			denominator += P * inC;
-		} else if (z < 0) { // Íons negativos: invertido (ex.: Cl-)	
+		} else if (z < 0) { // Negative ions: inverted (e.g., Cl-)
 			numerator += P * inC;
 			denominator += P * outC;
 		}
@@ -50,7 +50,7 @@ let calculate_second_part_goldman = (ions) => {
 let calculate_goldman_potential = (ions) => {
 	let first = calculate_first_part_goldman();
 	let second = calculate_second_part_goldman(ions);
-	return first * second * 1000; // para mV
+	return first * second * 1000; // to mV
 };
 
 let Vm = calculate_goldman_potential([
@@ -86,7 +86,7 @@ let calculate_first_part_goldman = () => {
 	return (R * T) / F;
 };
 
-// Íons em formato:
+// Ions in format:
 // [{ permeabilidade, valencia, inside, outside }, ...]
 let calculate_second_part_goldman = (ions) => {
 	let numerator = 0;
@@ -97,12 +97,12 @@ let calculate_second_part_goldman = (ions) => {
 		const inC = ion.inside;
 		const outC = ion.outside;
 		const z = ion.valencia;
-	
-		// Íons positivos: fora no numerador, dentro no denominador	
+
+		// Positive ions: outside in numerator, inside in denominator
 		if (z > 0) {
 			numerator += P * outC;
 			denominator += P * inC;
-		} else if (z < 0) { // Íons negativos: invertido (ex.: Cl-)	
+		} else if (z < 0) { // Negative ions: inverted (e.g., Cl-)
 			numerator += P * inC;
 			denominator += P * outC;
 		}
@@ -114,7 +114,7 @@ let calculate_second_part_goldman = (ions) => {
 let calculate_goldman_potential = (ions) => {
 	let first = calculate_first_part_goldman();
 	let second = calculate_second_part_goldman(ions);
-	return first * second * 1000; // para mV
+	return first * second * 1000; // to mV
 };
 
 let Vm = calculate_goldman_potential([

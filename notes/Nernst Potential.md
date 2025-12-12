@@ -20,23 +20,23 @@ The ions want to move from a high concentration medium to a low concentration me
 
 This can be calculated using the [[Nernst Potential]] for a single ion, but in reality of a cell, many ions can be present, that's why we use the [[Goldman Equation]] to reach the steady state for a cell.
 
-**Como entender Nernst Potential?**
-Imagina uma célula que tem um monte de átomos de potássio (K+) dentro dela
-e fora dela tem bem pouco.
+**How to understand Nernst Potential?**
+Imagine a cell that has a bunch of potassium atoms (K+) inside it
+and very little outside it.
 
-o potencial de difusão [[Diffusion]] vai fazer com que os átomos de potássio saiam do interior da célula para o exterior, conforme eles fazem isso, eles levam suas cargas positivas com eles
+the diffusion potential [[Diffusion]] will cause the potassium atoms to leave the interior of the cell to the exterior, as they do this, they take their positive charges with them
 
-e agora com isso, o lado externo da célula se torna positivo
+and now with this, the external side of the cell becomes positive
 
-porque? 
+why?
 
-porque para gerar voltagem [[Voltage]] não é a quantidade total de íons, e sim um micro desbalanceamento entre os dois lados da membrana. E se o K+ sai ele leva a carga positiva para fora, interior perde + e exterior ganha +; isso significa que interior mais negativo, exterior mais positivo .
+because to generate voltage [[Voltage]] it's not the total amount of ions, but rather a micro imbalance between the two sides of the membrane. And if K+ leaves it takes the positive charge out, interior loses + and exterior gains +; this means that interior more negative, exterior more positive.
 
-E então
+And then
 
-Como o exterior da célula [[Neuron]] ficou positivo e o potássio carrega com si uma carga positiva, isso gera um electrical gradient [[Electrostatic force]]  que é uma força que vai tentar anular a força da difusão, pois como os opostos se atraem e os iguais se repelem, como o potássio carrega a carga positiva e o exterior da célula ficou positivo e o interior da célula ficou negativo vai ser criado essa força electrostatic que quer deixar os átomos de potássio dentro da célula onde eles estão atraídos que é negativo.
+As the exterior of the cell [[Neuron]] became positive and potassium carries with it a positive charge, this generates an electrical gradient [[Electrostatic force]] which is a force that will try to cancel out the diffusion force, because since opposites attract and likes repel, since potassium carries the positive charge and the exterior of the cell became positive and the interior of the cell became negative an electrostatic force will be created that wants to keep the potassium atoms inside the cell where they are attracted which is negative.
 
-Quanto mais átomos de potássio saírem da célula essa força vai ficar cada vez mais forte até o momento em que ela anula a difusão e então acaba o movimento de ions de potássio.
+The more potassium atoms leave the cell this force will get stronger and stronger until the moment it cancels out diffusion and then the movement of potassium ions stops.
 
 What is the Nernst Equation?
 
