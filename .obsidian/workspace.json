@@ -1,0 +1,277 @@
+{
+  "main": {
+    "id": "146c29920c4396cb",
+    "type": "split",
+    "children": [
+      {
+        "id": "4226238c83971f12",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "3648d079e559fcd5",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
+            }
+          },
+          {
+            "id": "fc3c8ceff00f4687",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "voltage-gated channels.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "voltage-gated channels"
+            }
+          },
+          {
+            "id": "5aa9b63562ff41e7",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "refractory period.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "refractory period"
+            }
+          },
+          {
+            "id": "fb9a357b3a07b1d0",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "kinetics.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "kinetics"
+            }
+          }
+        ],
+        "currentTab": 1
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "25dff0bd5a0cc033",
+    "type": "split",
+    "children": [
+      {
+        "id": "c0769921b8775823",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "e3a90a2d663310f6",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "04d7fb0fe77d05f2",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "axon",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "7d4fbfae6d455929",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "aa567faf6c6c252c",
+    "type": "split",
+    "children": [
+      {
+        "id": "ee20c78f70d3ee0b",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "43ae513db4082ab5",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Ion Filters.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for Ion Filters"
+            }
+          },
+          {
+            "id": "6ea829f5e8be1122",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Ion Filters.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from Ion Filters"
+            }
+          },
+          {
+            "id": "894cb7ff3ce0a8fc",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "4948455614fb57ce",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "09e735cb35981a44",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Ion Filters.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of Ion Filters"
+            }
+          }
+        ],
+        "currentTab": 4
+      }
+    ],
+    "direction": "horizontal",
+    "width": 200,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false,
+      "copilot:Open Copilot Chat": false,
+      "simple-note-quiz:Quiz you note": false
+    }
+  },
+  "active": "e3a90a2d663310f6",
+  "lastOpenFiles": [
+    "assets/Pasted image 20251212124634.png",
+    "action potential.md",
+    "refractory period.md",
+    "assets/Pasted image 20251212124313.png",
+    "assets/Pasted image 20251212124056.png",
+    "assets/Pasted image 20251212123846.png",
+    "assets/Pasted image 20251212123819.png",
+    "assets/Pasted image 20251212123736.png",
+    "hyperpolarization.md",
+    "voltage-gated channels.md",
+    "kinetics.md",
+    "Goldman Equation.md",
+    "tetrodotoxin.md",
+    "depolarization.md",
+    "assets/Pasted image 20251210002115.png",
+    "Membrane Potential Exercises.md",
+    "Nernst Potential.md",
+    "Nernst potential exercise.md",
+    "membrane resistance.md",
+    "length constant.md",
+    "Ion Filters.md",
+    "How ions on the neuron can achieve equilibrium.md",
+    "assets/Pasted image 20251125015315.png",
+    "time constant exercises.md",
+    "time constants.md",
+    "Membrane Capacitance.md",
+    "axon.md",
+    "assets/Pasted image 20251125015014.png",
+    "axons.md",
+    "Cell Membrane.md",
+    "Resistance.md",
+    "time constant.md",
+    "low pass filter.md",
+    "axial resistance.md",
+    "assets/Pasted image 20251124234957.png",
+    "assets/BalloonMetaphorAnimation.gif.crdownload",
+    "articles/A non-invasive, flexible, lightweight, and wearable system for real-time ECG monitoring in freely moving mice\n.pdf",
+    "Untitled.canvas",
+    "articles/Donglei Emma Fan/Design and Modeling of a Versatile MicroNanomotor Propulsion\nSystem by Light-Guided Dielectrophoresis.pdf",
+    "articles/Donglei Emma Fan/Design and Modeling of a Versatile MicroNanomotor Propulsion\nSystem by Light-Guided Dielectrophoresis.pdf.crdownload",
+    "articles/Donglei Emma Fan/Nanotweezers_for_Manipulating_Untethered_MicroNano.pdf",
+    "articles/Donglei Emma Fan/Light programmable micro-nanomotors with optically tunable in-phase electric polarization.pdf",
+    "articles/Donglei Emma Fan/s41467-019-13255-6.pdf",
+    "articles/Donglei Emma Fan/A-roadmap-for-next-generation-nanomotors.pdf",
+    "articles/Donglei Emma Fan/A-roadmap-for-next-generation-nanomotors.pdf.crdownload",
+    "articles/Donglei Emma Fan/Massively parallel microbubble nano-assembly\n.pdf"
+  ]
+}

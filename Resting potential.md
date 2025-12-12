@@ -1,0 +1,6 @@
+#the-brain 
+**What is the resting potential?**
+The resting potential is the measured [[Neuron]] [[cell membrane]] potential for a cell that's at rest not actively sending a signal. For a neuron, the resting potential is close to the [[Nernst potential]] of potassium (why?). But it's important to know that the two are not the same.
+
+**Why does the neuron has the resting potential close to the Nernst Potential?**
+The neuron's resting potential is close to the Nernst potential of potassium because, at rest, the membrane is far more permeable to K⁺ than to any other ion, largely due to the abundance of potassium leak channels. Since K⁺ can cross the membrane much more easily than sodium or other ions, its movements dominate the electrical balance, pulling the membrane voltage toward its own equilibrium value. A small sodium permeability prevents the resting potential from reaching the exact K⁺ equilibrium, making it slightly less negative, but overall the high potassium permeability is what makes the resting membrane potential settle near the Nernst potential for K⁺.
