@@ -23,12 +23,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "notes/action potential.md",
+                "file": "README.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "action potential"
+              "title": "README"
             }
           },
           {
@@ -225,13 +225,19 @@
       "simple-note-quiz:Quiz you note": false
     }
   },
-  "active": "e3a90a2d663310f6",
+  "active": "fc3c8ceff00f4687",
   "lastOpenFiles": [
+    "README.md.tmp.53431.1765556180781",
+    "README.md.tmp.53431.1765556170764",
+    "README.md.tmp.53431.1765556156945",
+    "README.md.tmp.53431.1765556140328",
+    "notes/action potential.md",
+    "README.md",
+    "README.md.tmp.53431.1765556059933",
     "notes/ATP.md",
     "notes",
     "notes/voltage-gated channels.md",
     "assets/Pasted image 20251212124634.png",
-    "notes/action potential.md",
     "notes/refractory period.md",
     "assets/Pasted image 20251212124313.png",
     "assets/Pasted image 20251212124056.png",
@@ -261,18 +267,12 @@
     "notes/Cell Membrane.md",
     "notes/Resistance.md",
     "notes/time constant.md",
-    "notes/low pass filter.md",
-    "notes/axial resistance.md",
     "assets/Pasted image 20251124234957.png",
     "assets/BalloonMetaphorAnimation.gif.crdownload",
     "articles/A non-invasive, flexible, lightweight, and wearable system for real-time ECG monitoring in freely moving mice\n.pdf",
     "Untitled.canvas",
     "articles/Donglei Emma Fan/Design and Modeling of a Versatile MicroNanomotor Propulsion\nSystem by Light-Guided Dielectrophoresis.pdf",
     "articles/Donglei Emma Fan/Design and Modeling of a Versatile MicroNanomotor Propulsion\nSystem by Light-Guided Dielectrophoresis.pdf.crdownload",
-    "articles/Donglei Emma Fan/Nanotweezers_for_Manipulating_Untethered_MicroNano.pdf",
-    "articles/Donglei Emma Fan/Light programmable micro-nanomotors with optically tunable in-phase electric polarization.pdf",
-    "articles/Donglei Emma Fan/s41467-019-13255-6.pdf",
-    "articles/Donglei Emma Fan/A-roadmap-for-next-generation-nanomotors.pdf",
-    "articles/Donglei Emma Fan/A-roadmap-for-next-generation-nanomotors.pdf.crdownload"
+    "articles/Donglei Emma Fan/Nanotweezers_for_Manipulating_Untethered_MicroNano.pdf"
   ]
 }
