@@ -1,6 +1,6 @@
 #biology , #bioelectricity 
 
-The [[action potential]] is a propagated change in the membrane potential of a neuron that begins with a depolarization of the membrane. If enough [[voltage-gated channels]] sodium channels open, then we enter the rising phase of the action potential. The rapid change is due to the sodium current from the rapidly opening channels. The next phase of the action potential, the falling phase, sees the membrane potential hyperpolarize [[hyperpolarization]] due to the opening of voltage gated potassium channels.
+The [[action potential]] is a propagated change in the membrane potential of a neuron that begins with a depolarization of the membrane. If enough [[Voltage-Gated channels]] sodium channels open, then we enter the rising phase of the action potential. The rapid change is due to the sodium current from the rapidly opening channels. The next phase of the action potential, the falling phase, sees the membrane potential hyperpolarize [[hyperpolarization]] due to the opening of voltage gated potassium channels.
 
 ![[Pasted image 20251212123736.png]]
 

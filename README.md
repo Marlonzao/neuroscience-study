@@ -30,11 +30,11 @@ This vault is structured as a learning resource that progressively builds knowle
 
 ### Ion Movement and Equilibrium
 
-- **[Ion Filters](notes/Ion%20Filters.md)** - Protein ion channels
+- **[Ion Filters](Ion%20Filters.md)** - Protein ion channels
 - **[Diffusion](notes/Diffusion.md)** - Principles of ion movement
 - **[Nernst Potential](notes/Nernst%20Potential.md)** - Equilibrium potential for individual ions
 - **[Goldman Equation](notes/Goldman%20Equation.md)** - Equilibrium with multiple ions
-- **[Sodium-Potassium Pump](notes/Sodium-Potassium%20Pump.md)** - Active transport mechanism
+- **[Sodium-Potassium Pump](Sodium-Potassium%20Pump.md)** - Active transport mechanism
 - **[Resting potential](notes/Resting%20potential.md)** - Membrane potential at rest
 
 ### Signal Propagation
@@ -46,7 +46,7 @@ This vault is structured as a learning resource that progressively builds knowle
 ### Action Potential and Signaling
 
 - **[action potential](notes/action%20potential.md)** - Complete action potential cycle
-- **[voltage-gated channels](notes/voltage-gated%20channels.md)** - Voltage-sensitive ion channels
+- **[Voltage-Gated channels](Voltage-Gated%20channels.md)** - Voltage-sensitive ion channels
 - **[depolarization](notes/depolarization.md)** - Membrane becoming more positive
 - **[hyperpolarization](notes/hyperpolarization.md)** - Membrane becoming more negative
 - **[refractory period](notes/refractory%20period.md)** - Absolute and relative refractory periods
@@ -58,8 +58,8 @@ The vault includes multiple exercise sets for practice:
 - [Membrane Potential Exercises](notes/Membrane%20Potential%20Exercises.md)
 - [Nernst potential exercise](notes/Nernst%20potential%20exercise.md)
 - [Goldman Equation Excercise](notes/Goldman%20Equation%20Excercise.md)
-- [Sodium-Potassium Pump Exercises](notes/Sodium-Potassium%20Pump%20Exercises.md)
-- [Ion Filters Excercises](notes/ion%20filters%20excercises.md)
+- [Sodium-Potassium Pump](Sodium-Potassium%20Pump.md)
+- [Ion Filters Excercises](Ion%20Filters.md)
 - [Capacitance Exercises](notes/Capacitance%20Exercises.md)
 - [Ohm's Law Exercise](notes/Ohm's%20Law%20Exercise.md)
 - [Resistance exercises](notes/Resistance%20exercises.md)
@@ -85,7 +85,7 @@ The vault includes multiple exercise sets for practice:
    - Learn about [length constant](notes/length%20constant.md) and [time constant](notes/time%20constant.md)
 
 6. **Active Signaling** → Action potential generation
-   - Dive into [action potential](notes/action%20potential.md) and [voltage-gated channels](notes/voltage-gated%20channels.md)
+   - Dive into [action potential](notes/action%20potential.md) and [Voltage-Gated channels](Voltage-Gated%20channels.md)
 
 7. **Advanced Topics** → Refractory periods, kinetics, and toxin effects
    - Explore [refractory period](notes/refractory%20period.md), [kinetics](notes/kinetics.md), [tetrodotoxin](notes/tetrodotoxin.md)
