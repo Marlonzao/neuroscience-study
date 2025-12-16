@@ -105,12 +105,12 @@ The vault includes multiple exercise sets for practice:
 - [tetrodotoxin](notes/tetrodotoxin.md) - Toxin that blocks sodium channels
 
 ### Researchers and Awards
-- [Kavli Prize](notes/Kavli%20Prize.md)
-- [the 2024 kavli prize for nanotechnology](notes/the%202024%20kavli%20prize%20for%20nanotechnology.md)
-- [Robert S. Langer](notes/Robert%20S.%20Langer.md)
-- [Chad A. Mirkin](notes/Chad%20A.%20Mirkin.md)
-- [Armand Paul Alivisatos](notes/Armand%20Paul%20Alivisatos.md)
-- [Donglei Emma Fan](notes/Donglei%20Emma%20Fan.md)
+- [Kavli Prize](Kavli%20Prize.md)
+- [the 2024 kavli prize for nanotechnology](the%202024%20kavli%20prize%20for%20nanotechnology.md)
+- [Robert S. Langer](Robert%20S.%20Langer.md)
+- [Chad A. Mirkin](Chad%20A.%20Mirkin.md)
+- [Armand Paul Alivisatos](Armand%20Paul%20Alivisatos.md)
+- [Donglei Emma Fan](Donglei%20Emma%20Fan.md)
 - [Dip-pen nanolithography](notes/Dip-pen%20nanolithography.md)
 - [alkane thiolates](notes/alkane%20thiolates.md)
 

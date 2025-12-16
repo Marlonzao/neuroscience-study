@@ -1,0 +1,5 @@
+- neuroscience exploring the brain
+- principles of neural science 
+- exploring the brain from inside out
+- dynamical systems in neural science
+- neural dynamics (https://neuronaldynamics.epfl.ch/online/index.html)
