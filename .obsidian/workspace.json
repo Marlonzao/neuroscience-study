@@ -13,12 +13,68 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "notes/Famous Scientists/Ian Quah.md",
+                "file": "notes/Neuron.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Ian Quah"
+              "title": "Neuron"
+            }
+          },
+          {
+            "id": "1859512ca193fb94",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "notes/Synapse.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Synapse"
+            }
+          },
+          {
+            "id": "82c4d1fa4e08f04e",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "notes/glia.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "glia"
+            }
+          },
+          {
+            "id": "ee07702994edc683",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "notes/axial resistance.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "axial resistance"
+            }
+          },
+          {
+            "id": "32d207447bb331e3",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "saltatory conduction.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "saltatory conduction"
             }
           },
           {
@@ -33,7 +89,8 @@
               "title": "Single Cortical Neurons as Deep Artificial Neural Networks"
             }
           }
-        ]
+        ],
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -65,7 +122,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "membrane resistance",
+                "query": "If we decrease the diameter of the axon",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -86,7 +143,8 @@
               "title": "Bookmarks"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -197,12 +255,34 @@
       "simple-note-quiz:Quiz you note": false
     }
   },
-  "active": "c387440c110a8a0f",
+  "active": "ee07702994edc683",
   "lastOpenFiles": [
+    "notes/time constant.md",
+    "notes/length constant.md",
+    "notes/Nernst potential exercise.md",
+    "notes/Nernst Potential.md",
+    "notes/Goldman Equation.md",
+    "notes/Membrane Potential.md",
+    "notes/Goldman Equation Excercise.md",
+    "assets/Pasted image 20251216143151.png",
+    "Untitled.canvas",
+    "Untitled 1.canvas",
+    "notes/Myelin.md",
+    "notes/Nodes of Ranvier.md",
+    "notes/glia.md",
+    "notes/Synapse.md",
+    "notes/Neuron.md",
+    "articles/Single Cortical Neurons as Deep Artificial Neural Networks.pdf",
+    "notes/saltatory conduction.md",
+    "notes/Capacitance.md",
+    "assets/Pasted image 20251216134031.png",
+    "notes/axon.md",
     "sources/courses.md",
+    "notes/Soma.md",
+    "notes/dendrite.md",
+    "notes/Synaptic transmission.md",
     "notes/Famous Scientists/Ian Quah.md",
     "notes/Institutes/Allen Institute.md",
-    "articles/Single Cortical Neurons as Deep Artificial Neural Networks.pdf",
     "notes/Institutes",
     "notes/Prizes/the 2024 kavli prize for nanotechnology.md",
     "notes/Famous Scientists/David Beniaguev.md",
@@ -213,29 +293,10 @@
     "articles/ssrn-3717773.pdf",
     "articles/A non-invasive, flexible, lightweight, and wearable system for real-time ECG monitoring in freely moving mice\n.pdf",
     "sources/books to read.md",
-    "2025-12-15.md",
-    "Untitled.canvas",
-    "notes/Membrane transport proteins/Ion channels/Ion channel.md",
-    "notes/Membrane transport proteins/Ion channels/Ion Filters.md",
-    "notes/length constant.md",
-    "notes/axial resistance.md",
-    "notes/time constant.md",
-    "notes/refractory period.md",
-    "notes/depolarization.md",
-    "sources/Neuroscience online textbook.md",
-    "notes/low pass filter.md",
     "sources",
-    "notes/Membrane transport proteins/Ion channels/Voltage-Gated channels.md",
-    "notes/Membrane transport proteins/Active Transport/Sodium-Potassium Pump.md",
-    "notes/Sodium-Potassium Pump Exercises.md",
     "notes/Membrane transport proteins/Active Transport",
     "Untitled 1",
     "notes/Membrane transport proteins",
-    "notes/ion filters excercises.md",
-    "notes/action potential.md",
-    "notes/Famous Scientists/Armand Paul Alivisatos.md",
-    "notes/Famous Scientists/Chad A. Mirkin.md",
-    "notes/Capacitance Exercises.md",
     "assets/Pasted image 20251212124634.png",
     "assets/Pasted image 20251212124313.png",
     "assets/Pasted image 20251212124056.png",
@@ -243,8 +304,6 @@
     "assets/Pasted image 20251212123819.png",
     "assets/Pasted image 20251212123736.png",
     "assets/Pasted image 20251210002115.png",
-    "assets/Pasted image 20251125015315.png",
-    "assets/Pasted image 20251125015014.png",
-    "assets/Pasted image 20251124234957.png"
+    "assets/Pasted image 20251125015315.png"
   ]
 }

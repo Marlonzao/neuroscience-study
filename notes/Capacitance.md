@@ -18,11 +18,17 @@ Capacitance refers to the ability to store charge. If the membrane is thicker, t
 
 If we wanted the membrane to respond more quickly, we'd either need a different dielectric material or we need to somehow make the membrane thicker.
 
+<hr>
+
 **Why would we want the membrane to responde more quickly?**
 We would want the membrane to respond more quickly because a lower capacitance allows the membrane potential to change faster when current flows, meaning the neuron can depolarize and repolarize more rapidly, fire action potentials at higher frequencies, and transmit information with less delay; in specialized systems where speed is critical—such as escape reflexes, rapid sensory processing, or fast-conducting pathways in large animals—having a membrane that charges and discharges quickly improves reaction times and overall signal-transmission efficiency.
 
+<hr>
+
 **And how does making the membrane thicker help?**
 Making the membrane thicker helps because capacitance is inversely related to the distance between the two “plates,” and in a biological membrane those plates are the conductive solutions inside and outside the cell; by increasing the membrane’s thickness, you increase the separation between these conductive regions, which reduces capacitance, and with lower capacitance the membrane requires less charge to change its voltage, because there's fewer "micro batteries" in the way, allowing it to depolarize and repolarize faster and therefore respond more quickly to incoming currents.
+
+<hr>
 
 **And how does the increase of  the separation between these conductive regions reduces capacitance?**
 Increasing the separation between the conductive regions (the inside and outside solutions) reduces capacitance because capacitance measures how much charge a structure can store per unit change in voltage, and when the two charge-holding surfaces are farther apart, the electric field linking them becomes weaker, so it takes less stored charge to create the same [[Voltage]] difference; in practical terms, a greater distance means the system is worse at storing charge, so its capacitance drops, and with lower capacitance the membrane voltage can change more quickly in response to current.
@@ -39,16 +45,22 @@ Let's see how we can formalize this notion of responsiveness of the membrane.
 
 Just as we were able to define a length constant, we can also define a time constant.
 
-Instead of how far, we have how long. The time constant is how long it takes a piece of membrane to charge up to 63% of its final value in response to a step change in its input voltage. Say we have an axon with a membrane initially at 0 millivolts with a length constant of 1 millimeter and a time constant of two seconds. If we abruptly change the membrane voltage to around 100 millivolts at point A, what is the voltage at point B 1 millimeter away from A, two seconds after we make the change?
+<hr>
 
+**Instead of how far, we have how long. The time constant is how long it takes a piece of membrane to charge up to 63% of its final value in response to a step change in its input voltage. Say we have an axon with a membrane initially at 0 millivolts with a length constant of 1 millimeter and a time constant of two seconds. If we abruptly change the membrane voltage to around 100 millivolts at point A, what is the voltage at point B 1 millimeter away from A, two seconds after we make the change?**
 A) ~63 mV
 B) ~23 mV
 C) It can’t be determined
-
-Right Answer: B
-
-Explanation:
+**Right Answer: B**
+**Explanation:**
 The membrane voltage is changed from 0 to 100 mV, and so after 2 sec (1 time constant), the voltage will have changed to 0.63 x 100 = 63 mV. This is because the time constant is how long it takes the voltage change to reach 63% of its final value. Now recall that one length constant corresponds to a drop in voltage to 37% of its initial value. So if the voltage at A is currently 63 mV, then the voltage at B (1 length constant away) is 63 x 0.37 = ~23 mV. The time constant doesn't depend on membrane capacitance alone but also on membrane resistance.
+
+<hr>
 
 Exercises: 
 [[Capacitance Exercises]]
+
+<hr>
+
+**how does capacitors work, whys does the current simply does not arc between the two plates?**
+It can happen, when current is too large for the insulator material to handle, it is why capacitors blow. 

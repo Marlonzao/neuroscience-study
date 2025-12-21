@@ -1,7 +1,7 @@
 #the-brain 
 
 The neuron is composed of which three parts?
-Dendrites, Soma and Axon
+[[Dendrite]], [[Soma]], [[Axon]], [[Synapse]]
 
 ![[Pasted image 20251124232603.png]]
 
@@ -31,3 +31,5 @@ A neuron needs to be able to send electrical signals in the form of changes in i
 Since all of the mobile charges in a cell are carried by ions in solution, the current in a cell is all about the net flow of ions. In a neuron, these ionic currents principally flow in two directions: across the membrane and down through the cytoplasm. For instance, down an axon. Which is a long, thin process down which neurons send signals to other neurons. This implies that we need to think about two different resistances. [[membrane resistance]]: opposing flows across the membrane. And [[axial resistance]]:  opposing flow of current through the cytoplasm. In both of these cases, from [[Ohm's Law]] we can see that, for a given [[Voltage]], increasing the [[Resistance]] implies a reciprocal decrease in the current.
 
 [[Resistance in neuron exercise]]
+
+there are 100 billions neurons in the brain

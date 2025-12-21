@@ -107,6 +107,29 @@ If there are only passive leakage channels, then making the membrane potential f
 
 <hr>
 
+**For a fictional neuron, the Nernst potential of the Mg2+ ion is +30 mV. Given this information, where is the ion more highly concentrated?**
+A) Mg2+ is at a higher concentration inside the cell
+B) Mg2+ is at a higher concentration outside the cell
+C) There is not enough information to determine the answer
+**Right answer: B) Mg2+ is at a higher concentration outside the cell**
+**Explanation:**
+Mg2+ is a positive ion, and if its Nernst potential is positive then that means, to reach equilibrium, Mg2+ ions need to move into the cell (thus making the membrane potential more positive). So, Mg2+ must be more concentrated outside of the neuron. This answer can also be derived from the equation for the Nernst potential, by plugging in different numbers for the intracellular and extracellular concentrations of Mg2+ to see what provides a final answer of +30 mV.
+**Rule of thumb (very useful for exams):**
+- **Cation + positive Eₙₑᵣₙₛₜ → higher concentration outside**
+- **Cation + negative Eₙₑᵣₙₛₜ → higher concentration inside**
+#needs-more-study 
+
+<hr>
+
+**For a regular neuron, the Nernst potential of K+ is about -90 mV. If a researcher applies a drug that binds to and blocks 50% of K+ leak channels, what will the new Nernst potential of K+ be?**
+A) 0 mV
+B) -45 mV
+C) -90 mV
+D) -135 mV
+E) -180 mV
+**Right answer: C) -90 mV**
+**Explanation**
+The Nernst potential should actually stay the same. Regardless of the number of open channels (the permeability of the ion), the Nernst potential will be the same. This is also clear from the Nernst potential equation, which does not have any term for the ion’s permeability.
 
 Learn more about:
 [[Nernst Potential]]

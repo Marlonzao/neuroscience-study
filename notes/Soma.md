@@ -1,0 +1,1 @@
+The cell body or _soma_ contains the nucleus and the other organelles necessary for [[neuron]] cellular function
